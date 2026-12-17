@@ -47,7 +47,7 @@
     "@typespec/openapi3": "1.18.0",
     "effect": "4.2.1",
     "oas-truth": "0.6.1",
-    "oxfmt": "^0.75.0"
+    "oxfmt": "^0.83.0"
   },
   "devDependencies": {
     "@types/node": "24.19.4"
